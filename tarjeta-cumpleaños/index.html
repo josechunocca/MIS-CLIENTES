@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e9">
+  <meta name="description" content="Una pequeña historia creada con cariño para Leydi.">
+  <title>Para Leydi — Feliz cumpleaños</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="petals" aria-hidden="true"></div>
+
+  <main>
+    <!-- PORTADA -->
+    <section class="screen hero active" id="inicio">
+      <div class="eyebrow"><span class="tiny-star">✦</span> UN DÍA MUY ESPECIAL <span class="tiny-star">✦</span></div>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope" aria-label="Sobre cerrado">
+          <div class="envelope-back"></div>
+          <div class="letter-peek">Para Leydi <span>♡</span></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+          <div class="wax-seal">L</div>
+        </div>
+      </div>
+      <p class="script-note">Hay algo que preparé especialmente para ti…</p>
+      <h1>Una sorpresa<br><em>para Leydi</em></h1>
+      <p class="intro">Porque hay personas que hacen más bonito el mundo con solo estar en él.</p>
+      <button class="button button-primary" id="openLetter">Abrir mi sorpresa <span>♡</span></button>
+      <div class="scroll-hint">HECHO CON CARIÑO <span>✦</span></div>
+    </section>
+
+    <!-- MENSAJE -->
+    <section class="screen message-section" id="mensaje">
+      <div class="section-kicker">01 — UNAS PALABRAS PARA TI</div>
+      <div class="message-card">
+        <div class="card-flower">✿</div>
+        <p class="script-note">Querida Leydi,</p>
+        <h2>Hoy celebramos <em>tu vida.</em></h2>
+        <p class="letter-copy" id="typedMessage"></p>
+        <p class="signature">Con mucho cariño, <span>José</span></p>
+      </div>
+      <button class="button button-outline next-button" data-next="recuerdos">Continuar la historia <span>→</span></button>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="screen memories-section" id="recuerdos">
+      <div class="section-kicker">02 — PEQUEÑOS GRANDES RECUERDOS</div>
+      <h2>Momentos que merecen<br><em>quedarse para siempre.</em></h2>
+      <p class="section-intro">Cada fotografía guarda un instante. Reemplaza estas imágenes por sus recuerdos favoritos.</p>
+      <div class="gallery" id="gallery">
+        <button class="photo-card photo-tall" data-photo="assets/foto-1.jpg" data-caption="Un recuerdo especial">
+          <img src="assets/foto-1.jpg" alt="Fotografía de un recuerdo especial" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85'">
+          <span class="photo-caption">Un recuerdo especial <b>♡</b></span>
+        </button>
+        <button class="photo-card photo-offset" data-photo="assets/foto-2.jpg" data-caption="De esos días bonitos">
+          <img src="assets/foto-2.jpg" alt="Fotografía de un día bonito" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85'">
+          <span class="photo-caption">De esos días bonitos <b>♡</b></span>
+        </button>
+        <button class="photo-card" data-photo="assets/foto-3.jpg" data-caption="Una sonrisa para recordar">
+          <img src="assets/foto-3.jpg" alt="Fotografía de una sonrisa" onerror="this.src='https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85'">
+          <span class="photo-caption">Una sonrisa para recordar <b>♡</b></span>
+        </button>
+        <button class="photo-card photo-offset" data-photo="assets/foto-4.jpg" data-caption="Y muchos momentos más">
+          <img src="assets/foto-4.jpg" alt="Fotografía de un momento compartido" onerror="this.src='https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85'">
+          <span class="photo-caption">Y muchos momentos más <b>♡</b></span>
+        </button>
+      </div>
+      <p class="gallery-hint">Toca una fotografía para verla más grande</p>
+      <button class="button button-outline next-button" data-next="deseo">Hay algo más para ti <span>→</span></button>
+    </section>
+
+    <!-- DESEO / VELA -->
+    <section class="screen wish-section" id="deseo">
+      <div class="section-kicker">03 — PIDE UN DESEO</div>
+      <h2>Un deseo bonito<br><em>para un nuevo año de vida.</em></h2>
+      <p class="section-intro">Enciende tu deseo y luego toca el botón para apagar la velita.</p>
+      <div class="cake-scene">
+        <div class="candle">
+          <div class="flame" id="flame"></div>
+          <div class="wick"></div>
+          <div class="candle-body"></div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-body"><span class="icing">♡　♡　♡</span></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="wish-status" id="wishStatus">Cierra los ojos un instante y piensa en tu deseo.</p>
+      <button class="button button-primary" id="blowCandle">Apagar la velita ✨</button>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+      <button class="button button-outline next-button hidden" id="finalButton" data-next="final">Descubrir el último mensaje <span>→</span></button>
+    </section>
+
+    <!-- FINAL -->
+    <section class="screen final-section" id="final">
+      <div class="section-kicker">04 — Y PARA TERMINAR…</div>
+      <div class="final-heart">♡</div>
+      <h2>Que la vida te devuelva<br><em>toda la alegría que das.</em></h2>
+      <p class="final-copy">Que este nuevo capítulo llegue lleno de calma, oportunidades, sueños cumplidos y personas que te quieran bonito. Nunca dejes de brillar a tu manera.</p>
+      <div class="name-lockup">José <span>&</span> Leydi</div>
+      <p class="final-date">Feliz cumpleaños, Leydi.</p>
+      <button class="button button-outline" id="restart">Volver a vivir la sorpresa ↺</button>
+      <div class="footer-note">CREADO CON CARIÑO · PARA TI</div>
+    </section>
+  </main>
+
+  <!-- VISOR DE FOTOGRAFÍAS -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Cerrar">×</button>
+    <img id="lightboxImage" src="" alt="Fotografía ampliada">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <audio id="backgroundMusic" loop>
+    <!-- Coloca tu archivo musical en assets/musica.mp3 y descomenta la línea siguiente -->
+    <!-- <source src="assets/musica.mp3" type="audio/mpeg"> -->
+  </audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Activar música" title="Música">♫</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
